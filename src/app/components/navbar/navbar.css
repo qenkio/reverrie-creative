@@ -1,0 +1,88 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    background-color: #262626;
+    /* Assuming navbar is on top of page bg */
+    width: 100%;
+    position: relative;
+    /* Or fixed/sticky if needed */
+    z-index: 100;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    object-fit: contain;
+    /* Adjust size as needed if width/height props are not enough */
+}
+
+.navbar-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: #a0a0a0;
+    /* Greyish text for inactive */
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link.active-project {
+    color: #C6FF7C;
+    /* Lime green */
+}
+
+.dot {
+    font-size: 1.2rem;
+    line-height: 0;
+    color: #C6FF7C;
+}
+
+.navbar-cta {
+    display: flex;
+    align-items: center;
+}
+
+.cta-button {
+    background-color: #C6FF7C;
+    /* Lime green */
+    color: #000000;
+    padding: 0.7rem 1.8rem;
+    border-radius: 9999px;
+    /* Rounded pill shape */
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    background-color: #C6FF7C;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 1.5rem;
+    }
+
+    .navbar-links {
+        display: none;
+        /* Hide links on mobile for now, or add hamburger menu */
+    }
+}

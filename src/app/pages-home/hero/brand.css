@@ -1,0 +1,145 @@
+/* Hero Brand Section */
+.hero-brand-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.brand-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Brand Title */
+.brand-title {
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: 600;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 40px;
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+/* Marquee Container */
+.marquee {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    user-select: none;
+    mask-image: linear-gradient(to right,
+            transparent,
+            black 10%,
+            black 90%,
+            transparent);
+    -webkit-mask-image: linear-gradient(to right,
+            transparent,
+            black 10%,
+            black 90%,
+            transparent);
+}
+
+/* Marquee Content */
+.marquee-content {
+    display: flex;
+    animation: scroll-left 25s linear infinite;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+/* Pause animation on hover */
+.marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* Brand Item */
+.brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: 100px;
+    padding: 0 40px;
+    transition: all 0.3s ease;
+}
+
+.brand-item:hover {
+    transform: translateY(-5px);
+}
+
+.brand-item img {
+    max-width: 120px;
+    max-height: 50px;
+    height: auto;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(100%) opacity(0.7);
+    transition: all 0.3s ease;
+}
+
+.brand-item:hover img {
+    filter: grayscale(0%) opacity(1);
+}
+
+/* Scroll Animation */
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-brand-section {
+        padding: 60px 0;
+    }
+
+    .brand-title {
+        margin-bottom: 40px;
+    }
+
+    .brand-item {
+        height: 80px;
+        padding: 0 30px;
+    }
+
+    .brand-item img {
+        max-height: 45px;
+        max-width: 100px;
+    }
+
+    .marquee-content {
+        animation-duration: 20s;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-brand-section {
+        padding: 40px 0;
+    }
+
+    .brand-title {
+        margin-bottom: 30px;
+    }
+
+    .brand-item {
+        height: 70px;
+        padding: 0 20px;
+    }
+
+    .brand-item img {
+        max-height: 35px;
+        max-width: 80px;
+    }
+
+    .marquee-content {
+        animation-duration: 15s;
+    }
+}

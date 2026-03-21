@@ -1,0 +1,242 @@
+/* Global Home Container */
+.home-container {
+    background-color: #262626;
+    /* Deep dark background */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px 80px;
+    font-family: 'Inter', sans-serif;
+    /* Fallback font */
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.home-content {
+    text-align: center;
+    max-width: 1400px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+/* Subtitle */
+.subtitle {
+    display: block;
+    color: #ff5e3a;
+    /* Orange-ish red */
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* Main Hero Title */
+.hero-title-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.hero-title {
+    font-size: 6rem;
+    font-weight: 900;
+    line-height: 0.9;
+    text-transform: uppercase;
+    font-family: 'Impact', 'Anton', sans-serif;
+    /* Condensed bold font */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.block-text {
+    display: block;
+}
+
+.highlight-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+.highlight-text {
+    color: #FDFD96;
+    /* Pastel Yellow for RESULTS */
+}
+
+/* Inline Real Image */
+.image-inline .person-image-inline {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    transform: rotate(-5deg);
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Floating Badges */
+.badge {
+    position: absolute;
+    padding: 6px 18px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: #333;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+    text-transform: capitalize;
+    width: max-content;
+    white-space: nowrap;
+}
+
+.badge-strategy {
+    top: -30px;
+    left: 0px;
+    background: #FDFD96;
+    /* Yellow */
+    transform: rotate(-10deg);
+}
+
+.badge-success {
+    top: -60px;
+    right: 20px;
+    background: #FFDAC1;
+    /* Peach/Orange */
+    transform: rotate(12deg);
+}
+
+.badge-marketing {
+    position: absolute;
+    bottom: 20px;
+    right: -80px;
+    background: #E0BBE4;
+    /* Lavender */
+    transform: rotate(-8deg);
+}
+
+/* Description */
+.description {
+    color: #ccc;
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 20px auto 50px;
+    line-height: 1.6;
+}
+
+/* Call to Action Button */
+.cta-button-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #CCFB5D;
+    /* Lime Green */
+    color: #000;
+    padding: 18px 36px;
+    border-radius: 60px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 2px solid transparent;
+}
+
+.cta-button-main:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(204, 251, 93, 0.2);
+}
+
+.arrow {
+    font-size: 20px;
+    line-height: 1;
+}
+
+/* Animations */
+@keyframes float {
+    0% {
+        transform: translateY(0px) rotate(var(--rot));
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(var(--rot));
+    }
+
+    100% {
+        transform: translateY(0px) rotate(var(--rot));
+    }
+}
+
+/* Fix CSS variable usage in animation for rotation retention */
+.badge-strategy {
+    --rot: -10deg;
+}
+
+.badge-success {
+    --rot: 12deg;
+}
+
+.badge-marketing {
+    --rot: -8deg;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home-container {
+        padding: 60px 20px 60px;
+        min-height: auto;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .highlight-row {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .badge-strategy {
+        left: 0;
+        top: -30px;
+        font-size: 10px;
+    }
+
+    .badge-success {
+        right: 0;
+        top: -50px;
+        font-size: 10px;
+    }
+
+    .badge-marketing {
+        right: -10px;
+        bottom: -20px;
+        font-size: 10px;
+    }
+
+    .image-inline .person-image-placeholder {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-container {
+        padding: 40px 20px 40px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .badge {
+        padding: 5px 10px;
+    }
+}
