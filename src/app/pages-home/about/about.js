@@ -56,7 +56,7 @@ const About = () => {
                     <div className="about-content">
                         <div className="about-text-column">
                             <p>
-                                A Sukabumi-based creative agency pushing brands beyond boundaries — through design, storytelling, and strategy. We are a multidisciplinary design studio rooted in the cultural heart of Sukabumi. Our passion is to craft visionary solutions for ambitious brands. Yogyakarta-based creative agency pushing brands beyond boundaries — through design,
+                                A Sukabumi-based creative agency pushing brands beyond boundaries — through design, storytelling, and strategy. We are a multidisciplinary design studio rooted in the cultural heart of Sukabumi. Our passion is to craft visionary solutions for ambitious brands. Sukabumi-based creative agency pushing brands beyond boundaries — through design,
                             </p>
                         </div>
                         <div className="about-text-column">

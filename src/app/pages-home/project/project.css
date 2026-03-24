@@ -1,7 +1,7 @@
 .projects-section {
     width: 100%;
     background-color: #fff;
-    padding: 100px 5% 0 5%;
+    padding: 120px 5%;
     font-family: var(--font-primary, 'Inter', sans-serif);
 }
 
@@ -109,6 +109,10 @@
 
 /* Responsive adjustments */
 @media (max-width: 1024px) {
+    .projects-section {
+        padding: 100px 5%;
+    }
+
     .projects-title {
         font-size: 4rem;
     }
@@ -124,6 +128,10 @@
 }
 
 @media (max-width: 768px) {
+    .projects-section {
+        padding: 80px 5% 40px 5%;
+    }
+
     .projects-title {
         font-size: 3rem;
     }
@@ -144,7 +152,7 @@
 
 @media (max-width: 480px) {
     .projects-section {
-        padding: 60px 5% 40px 5%;
+        padding: 60px 5% 20px 5%;
     }
 
     .projects-title {
